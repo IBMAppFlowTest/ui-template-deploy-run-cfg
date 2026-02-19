@@ -10,6 +10,8 @@ app:
     artifactId: "ferret"
     version: "1.2"
     type: war
+    validation:
+      enabled: false
   
   # number of instances
   instances:
